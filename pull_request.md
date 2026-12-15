@@ -8,7 +8,7 @@ Dolapo Mohammed — Group 5
 - Minal Vaishnav — Group 5
 Ifunanya Peace Okeke
      Greg Odi - Group 5
-- **Ameesha Ajith** - Group 1
+- **Full name** - Group <Group number/name>
 - Oluwaseun Adegoke - Group 5
 Rita Gitamo - Group 1
 - **Osenat Alonge** — Group 5/172
@@ -200,3 +200,4 @@ Anand Sreekumar- Udemy course
 Gurubalan - DevOps 1
 Prince O
 Yeshwanth Madineni — Group <Your Group>
+Ameesha Ajith - Group 8

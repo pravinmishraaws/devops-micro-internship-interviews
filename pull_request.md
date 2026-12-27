@@ -273,3 +273,4 @@ Prashant Ujjawal — Group DMI Cohort 3
 - **Chavithina Charan Teja** - Group 2
 Tonye Bagshaw - Group 2
 AMOS KELECHI OLIJO   - GROUP 1
+- **Abdul Ganiyu Sumaila Ali** <Group 2>

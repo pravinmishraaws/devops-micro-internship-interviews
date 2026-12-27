@@ -276,3 +276,4 @@ AMOS KELECHI OLIJO   - GROUP 1
 - **Abdul Ganiyu Sumaila Ali** <Group 2>
 Muneer Ahmed Mohammed - Group2
 Diokpa Raphael .D. DMI Cohort 3- Group 2
+Richmond Usoh — Group 2

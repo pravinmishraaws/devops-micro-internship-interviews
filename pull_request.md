@@ -205,6 +205,7 @@ Ingvar H. - Group 1
 Anand Sreekumar- Udemy course
 Gurubalan - DevOps 1
 Prince O
+SHEKA HASSAN KARGBO
 Yeshwanth Madineni — Group <Your Group>
 Ameesha Ajith - Group 8
 Co-Mentor Greg Odi — Group 3

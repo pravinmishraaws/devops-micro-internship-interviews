@@ -289,3 +289,4 @@ Samuel Chaba Group 7
   Chibundu Ngozi Favour - Group 1
 Ransford Selorm Dzandu - Group 2
 - **Tolulope Omodara** - Group 1
+Reva Patne - Udemy Devops Course

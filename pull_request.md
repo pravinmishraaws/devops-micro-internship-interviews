@@ -1,7 +1,7 @@
 Mustapha Nurudeen Olalekan — Group 2
-
+Adekunle Adepoju  - Group 1
    Saroj khanal  - Group 1
-
+- **Kirangandhi Chitturi** — Group 1
   **Goodness Ojonuba** - Group 4
 Yaa Kesewaa Yeboah - Group 5
 Dolapo Mohammed — Group 5
@@ -13,6 +13,7 @@ Ifunanya Peace Okeke
 Rita Gitamo - Group 1
 - **Osenat Alonge** — Group 5/172
 <!-- Add your entry below this line -->
+- **Ayomikun Philip Ajayi** — Group <Group 2>
 **Joseph Ilashe Benjamin**  - Group 1
 - **Obianuju Florence Ohawuchi** — Group <Group 5 Name/Number>
 - **Aderinto Adedayo** — Group <Group 4>
@@ -188,8 +189,10 @@ BOYINBODE FUNMILAYO - GROUP 6
 ## 🧑‍🎓 Student List Full Name — Group <Group Name/Number>
 Oluchukwu Edeh - Group 6
 - **Ezeh Lilian Ezichi** — Group <Group 1>
+- **Millicent Amalachukwu Anadi** - Group <Group 1>
 Helen Lema Nega - Group 5
    Felix Emeka Nwobodo — Group 3
+PamelanChidinma Ezeotika - Group 2
 Ingvar H. - Group 1
 -Sannik Chakraborty - Group 4
 - **Taiwo Adebayo** — Group <Group Name/Number>
@@ -200,4 +203,47 @@ Anand Sreekumar- Udemy course
 Gurubalan - DevOps 1
 Prince O
 Yeshwanth Madineni — Group <Your Group>
+Ameesha Ajith - Group 8
+Co-Mentor Greg Odi — Group 3
+Christopher O. - DevOps 
+Busola Helen Awotimide — Group 3
+-**Sarah W AMADI** - Group 2
+- **Henrietta Ogochukwu Okechukwu** — Group <Group 1>
+- **Jacquelina Shalinie Stanley** — Group 2 - DMI Cohort 3 
+Ibitoye Oloni - Group 1
+- **Toluwalase Koroma** - Group <Group 1>
+**Neha Patel** — Group 2 
+Oluwatobiloba Reuben Adeje — Group 2
+Bharadwaja Kachiraju Group - 3
+- **Michael Okanlawon** — <Group 2>
+- **Ibinuolapo Sola** - <Group 1>
+- **Kingsley Erhatiemwonmon** — Group 2
+Stephen Chinedu Okam — Group 3
+- **Oluwagbade Odimayo** — Group 3
+- **Nebeolisa chiemelie Kelvin** - <Group 3>
+Ekweozor Nkemakonam Victoria - Group 2
+Timothy Olubiyi - Group 1
+Zahra'u Nura - <Group 2>
+Gideon Omole — Group 3
+George Adimowei Epebifie - Group 3
+**Godwin Obi** - Group 2/30
+-Oluwafemi Aremu  - Group 2
+- **Evangeline Obeta** - Group <Group 1>
+Courage Kwaku Senyo - Group 1
+- **Ubani Onu Chukwu** — Group 2
+**Anthonia Akwuohia - Group 3**
+- **Spencer Enchill** — Group 2
+- **Avoseh Moses** — Group 3
+- **Ashwini Garje** <Group 1>
+Gift Nkechi Juwe — Group 2
+-Oluwatobiloba Taiwo - Group 3
+Judah Oyekunle Marvellous Group 3
+Tim Olunna Obi — Group 2
+Ifeoma Akabueze — Group 3
+- Boyi Kenneth — Group 2
+Onyinyechi N. Nwoke - Group3
+- Andrew Ogunlana — Group 1
+-**Atoyebi Micheal** <Group 3> 
+- NJI ARIANE RUTH — Group 2
+- Adebukunola Oyetimehin - Group 1
 EZEOBI CHINECHEREM - Group 2

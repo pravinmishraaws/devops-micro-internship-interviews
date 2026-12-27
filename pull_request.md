@@ -279,3 +279,4 @@ Diokpa Raphael .D. DMI Cohort 3- Group 2
 Richmond Usoh — Group 2
 Egekenze Kelechi - Group 1
 - Oyebajo Inioluwa Flourish - Group 1
+Anish Kumar — Group DMI3G1

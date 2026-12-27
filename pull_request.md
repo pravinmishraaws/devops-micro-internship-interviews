@@ -269,3 +269,4 @@ Kleber Vincent Kakpo — Group 2
 Favour Iruoghene Agbaike — Group 1
 Aanuoluwapo Tolu-Omodara — Group 1
 Prashant Ujjawal — Group DMI Cohort 3
+**Olajide Kuti** — Group 1

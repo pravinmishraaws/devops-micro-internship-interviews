@@ -302,3 +302,4 @@ John Essel-Boafo - Group 1
 Bheemanathi Akshaya — Group CSE
 Nkongho Michael - Group 45
 Jamiu Dahunsi - Group 1
+- **Ginika Ndubuisi** — <Group 2>

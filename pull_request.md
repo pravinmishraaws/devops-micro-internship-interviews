@@ -13,6 +13,7 @@ Ifunanya Peace Okeke
 Rita Gitamo - Group 1
 - **Osenat Alonge** — Group 5/172
 <!-- Add your entry below this line -->
+- **Ayomikun Philip Ajayi** — Group <Group 2>
 **Joseph Ilashe Benjamin**  - Group 1
 - **Obianuju Florence Ohawuchi** — Group <Group 5 Name/Number>
 - **Aderinto Adedayo** — Group <Group 4>
@@ -200,5 +201,9 @@ Anand Sreekumar- Udemy course
 Gurubalan - DevOps 1
 Prince O
 Yeshwanth Madineni — Group <Your Group>
+Ameesha Ajith - Group 8
+Co-Mentor Greg Odi — Group 3
+Christopher O. - DevOps 
+Busola Helen Awotimide — Group 3
+-**Sarah W AMADI** - Group 2
 - **Henrietta Ogochukwu Okechukwu** — Group <Group 1>
-

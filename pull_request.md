@@ -207,3 +207,4 @@ Christopher O. - DevOps
 Busola Helen Awotimide — Group 3
 -**Sarah W AMADI** - Group 2
 - **Henrietta Ogochukwu Okechukwu** — Group <Group 1>
+- **Jacquelina Shalinie Stanley** — Group 2 - DMI Cohort 3 
